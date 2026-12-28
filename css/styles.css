@@ -368,6 +368,22 @@ p {
   margin: 0;
 }
 
+.sample-note {
+  margin: 0 0 0.55rem;
+}
+
+.sample-offer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin-top: 1.4rem;
+}
+
+.sample-offer .fine-print {
+  margin: 0;
+}
+
 .hero-visual img {
   width: 100%;
   border-radius: 28px;
@@ -1005,6 +1021,14 @@ details p:last-child {
   }
 
   .hero-actions {
+    width: 100%;
+  }
+
+  .sample-offer {
+    align-items: stretch;
+  }
+
+  .sample-offer .btn {
     width: 100%;
   }
 }
