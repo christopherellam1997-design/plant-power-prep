@@ -590,25 +590,73 @@ p {
 
 .price-panel {
   display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
+  grid-template-columns: 1fr 1fr;
   gap: 1.5rem;
   align-items: stretch;
 }
 
 .price-card {
-  background: var(--forest);
-  color: #eaf7ee;
+  display: flex;
+  flex-direction: column;
   border-radius: 28px;
   padding: 2rem;
   box-shadow: var(--shadow);
 }
 
+.price-card-light {
+  background: var(--paper);
+  color: var(--charcoal);
+  border: 1px solid var(--line);
+}
+
+.price-card-featured {
+  background: var(--forest);
+  color: #eaf7ee;
+}
+
 .price-card h2,
 .price-card h3 {
+  font-size: clamp(1.45rem, 2.4vw, 1.85rem);
+}
+
+.price-card-featured h2,
+.price-card-featured h3 {
   color: white;
 }
 
 .price-card .eyebrow {
+  color: var(--forest-mid);
+}
+
+.price-card-featured .eyebrow {
+  color: var(--sage);
+}
+
+.price-badge {
+  display: inline-flex;
+  align-self: flex-start;
+  margin: 0 0 0.9rem;
+  padding: 0.38rem 0.75rem;
+  border-radius: 999px;
+  background: var(--sage);
+  color: var(--forest-deep);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.price-tag {
+  margin: 0 0 0.85rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.price-card-light .price-tag {
+  color: var(--forest-mid);
+}
+
+.price-card-featured .price-tag {
   color: var(--sage);
 }
 
@@ -622,21 +670,45 @@ p {
 .price-amount strong {
   font-family: var(--serif);
   font-size: clamp(3rem, 6vw, 4.4rem);
-  color: white;
   letter-spacing: -0.05em;
   line-height: 1;
 }
 
+.price-card-light .price-amount strong {
+  color: var(--forest);
+}
+
+.price-card-featured .price-amount strong {
+  color: white;
+}
+
 .price-amount span {
-  color: var(--sage);
   font-size: 1.15rem;
 }
 
-.price-card .check-list li {
+.price-card-light .price-amount span {
+  color: var(--muted);
+}
+
+.price-card-featured .price-amount span {
+  color: var(--sage);
+}
+
+.price-nowrap {
+  white-space: nowrap;
+}
+
+.price-card .hero-actions {
+  margin-top: auto;
+  margin-bottom: 0;
+  padding-top: 1.4rem;
+}
+
+.price-card-featured .check-list li {
   color: #eaf7ee;
 }
 
-.price-card .check-list li::before {
+.price-card-featured .check-list li::before {
   background: var(--sage);
   box-shadow: none;
 }
@@ -646,6 +718,24 @@ p {
   border: 1px solid var(--line);
   border-radius: 28px;
   padding: 2rem;
+}
+
+.price-note-wide {
+  margin-top: 1.5rem;
+}
+
+.cta-band .hero-actions {
+  margin-top: 1.4rem;
+}
+
+.cta-club {
+  color: #eaf7ee;
+  border-color: rgba(216, 243, 220, 0.35);
+}
+
+.cta-club:hover {
+  background: rgba(216, 243, 220, 0.12);
+  color: white;
 }
 
 .faq-list {

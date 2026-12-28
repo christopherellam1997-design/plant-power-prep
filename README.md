@@ -2,8 +2,12 @@
 
 Static storefront for **The 4-Week High-Protein Budget Vegan Meal Prep System**.
 
-- Price: **£15.00 GBP**, one-time payment
-- Checkout: [https://payhip.com/b/H8hcd](https://payhip.com/b/H8hcd)
+A brand-new 4-week high-protein vegan meal plan drops every 4 weeks.
+
+- Single 4-Week Plan: **£15.00 GBP**, one-time — [https://payhip.com/b/H8hcd](https://payhip.com/b/H8hcd)
+- Monthly Meal Prep Club: **£9.00 GBP / month** — [https://payhip.com/PlantPowerPrep](https://payhip.com/PlantPowerPrep)
+
+The monthly club checkout URL is marked in the HTML (`#monthly-club-checkout`) so it can be swapped for a direct Payhip membership checkout link in one line.
 
 ## Pages
 
