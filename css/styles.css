@@ -187,6 +187,45 @@ p {
   color: #faf8f5;
 }
 
+.veganuary-offer {
+  background: #d8f3dc;
+  color: #1b4332;
+  border-bottom: 1px solid rgba(27, 67, 50, 0.12);
+}
+
+.veganuary-offer[hidden],
+.veganuary-offer-line[hidden] {
+  display: none !important;
+}
+
+.veganuary-offer-inner {
+  padding: 0.7rem 0;
+}
+
+.veganuary-offer p,
+.veganuary-offer-line {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.veganuary-offer a,
+.veganuary-offer-line a {
+  color: #1b4332;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.veganuary-offer a:hover,
+.veganuary-offer-line a:hover {
+  color: #12281f;
+}
+
+.veganuary-offer-line {
+  margin: 0.85rem 0 0;
+  color: #1b4332;
+}
+
 .site-header {
   position: sticky;
   top: 0;
@@ -983,6 +1022,11 @@ details p:last-child {
 
   .veganuary-banner p {
     flex: 1 1 100%;
+    font-size: 0.92rem;
+  }
+
+  .veganuary-offer p,
+  .veganuary-offer-line {
     font-size: 0.92rem;
   }
 

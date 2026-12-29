@@ -1,3 +1,10 @@
+const offerEndsAt = Date.parse("2027-01-31T23:59:00Z"); // 23:59 UK time; UK is on GMT in January
+if (Date.now() > offerEndsAt) {
+  document.querySelectorAll("[data-veganuary-offer]").forEach((el) => {
+    el.hidden = true;
+  });
+}
+
 const toggle = document.querySelector(".nav-toggle");
 const nav = document.querySelector(".nav");
 
