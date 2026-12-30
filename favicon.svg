@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Plant Power Prep">
+  <rect width="64" height="64" rx="16" fill="#1B4332"/>
+  <path d="M32 50c0-12 8-20 18-24-2 12-8 20-18 24Z" fill="#D8F3DC"/>
+  <path d="M32 50c0-12-8-20-18-24 2 12 8 20 18 24Z" fill="#95D5B2"/>
+  <path d="M32 50V22" stroke="#FAF8F5" stroke-width="3" stroke-linecap="round"/>
+</svg>
